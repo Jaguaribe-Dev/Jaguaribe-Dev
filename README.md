@@ -5,7 +5,6 @@ Estudante de Sistemas de Informação e desenvolvedor em formação. Estou apren
 ## Projetos em destaque
 
 - [Cardápio digital 9/3Cratos](https://github.com/Jaguaribe-Dev/cardapio-digital-93cratos) — interface de cardápio com carrinho e fluxo de pedido pelo WhatsApp.
-- [Protótipo de cardápio 9/3Cratos](https://github.com/Jaguaribe-Dev/meu-site) — versão de protótipo da interface.
 - [MedCariri](https://github.com/Jaguaribe-Dev/MedCariri-Projeto) — aplicação de terminal em Python para cadastro e agendamento de consultas.
 
 ## Tecnologias e interesses
