@@ -1,16 +1,15 @@
-## Hi there 👋
+# Olá, eu sou João Victor! 👋
 
-<!--
-**Jaguaribe-Dev/Jaguaribe-Dev** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Estudante de Sistemas de Informação e desenvolvedor em formação. Estou aprendendo JavaScript, React, Node.js, Python e n8n, e também tenho conhecimentos em SQL.
 
-Here are some ideas to get you started:
+## Projetos em destaque
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+- [Cardápio digital 9/3Cratos](https://github.com/Jaguaribe-Dev/Job-2) — interface de cardápio com carrinho e fluxo de pedido pelo WhatsApp.
+- [Protótipo de cardápio 9/3Cratos](https://github.com/Jaguaribe-Dev/meu-site) — versão de protótipo da interface.
+- [MedCariri](https://github.com/Jaguaribe-Dev/MedCariri-Projeto) — aplicação de terminal em Python para cadastro e agendamento de consultas.
+
+## Tecnologias e interesses
+
+JavaScript · React · Node.js · Python · SQL · n8n · Tailwind CSS
+
+Sempre aprendendo e construindo projetos para praticar desenvolvimento de software.
