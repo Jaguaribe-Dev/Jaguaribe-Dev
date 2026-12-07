@@ -11,6 +11,6 @@ Estudante de Sistemas de Informação e desenvolvedor em formação. Estou apren
 
 ## Tecnologias e interesses
 
-JavaScript · React · Node.js · Python · Java · SQL · n8n · HTML · CSS · GSAP · ScrollTrigger · Open-Meteo · Tailwind CSS
+JavaScript · React · Node.js · Python · Java · SQL · n8n · HTML · CSS · Tailwind CSS
 
 Sempre aprendendo e construindo projetos para praticar desenvolvimento de software.
